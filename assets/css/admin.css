@@ -1,0 +1,443 @@
+/**
+ * Role Manager - Admin Styles
+ */
+
+/* ============================================================================
+   GÉNÉRAL
+   ========================================================================= */
+
+.role-manager {
+    background: #f0f0f1;
+    padding: 20px;
+    margin-left: -20px;
+    margin-right: -20px;
+}
+
+.role-manager h1 {
+    color: #1d2327;
+}
+
+/* ============================================================================
+   STATISTIQUES
+   ========================================================================= */
+
+.role-manager-stats {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.stats-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stats-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stats-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 700;
+    color: #2271b1;
+    line-height: 1;
+}
+
+.stats-label {
+    display: block;
+    font-size: 14px;
+    color: #646970;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+/* ============================================================================
+   BADGES
+   ========================================================================= */
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-protected {
+    background: #fcf0f1;
+    color: #d63638;
+    border: 1px solid #f1aeb5;
+}
+
+.badge-info {
+    background: #e5f5fa;
+    color: #2271b1;
+    border: 1px solid #9ec5fe;
+}
+
+.badge-success {
+    background: #d1f0da;
+    color: #00a32a;
+    border: 1px solid #b1e4b9;
+}
+
+.badge-warning {
+    background: #fff3cd;
+    color: #996900;
+    border: 1px solid #ffe69c;
+}
+
+/* ============================================================================
+   TABLEAUX
+   ========================================================================= */
+
+.role-manager .wp-list-table {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.role-manager .wp-list-table thead th {
+    background: #f6f7f7;
+    font-weight: 600;
+    border-bottom: 2px solid #c3c4c7;
+}
+
+.role-manager .wp-list-table tbody tr {
+    transition: background-color 0.2s;
+}
+
+.role-manager .wp-list-table tbody tr:hover {
+    background-color: #f6f7f7;
+}
+
+.role-manager .column-actions {
+    white-space: nowrap;
+}
+
+.role-manager .column-actions .button {
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+/* ============================================================================
+   FORMULAIRES
+   ========================================================================= */
+
+.role-manager .form-table th {
+    width: 200px;
+    font-weight: 600;
+}
+
+.role-manager .form-table input[type="text"],
+.role-manager .form-table input[type="email"],
+.role-manager .form-table input[type="url"] {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* ============================================================================
+   GROUPES DE PERMISSIONS
+   ========================================================================= */
+
+.rm-capabilities-container {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.rm-capability-group {
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #f0f0f1;
+}
+
+.rm-capability-group:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.rm-group-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #1d2327;
+    display: flex;
+    align-items: center;
+}
+
+.rm-group-title label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.rm-group-toggle {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.rm-count {
+    font-size: 13px;
+    font-weight: normal;
+    color: #646970;
+    background: #f0f0f1;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.rm-capabilities-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 8px;
+    padding-left: 28px;
+}
+
+.rm-capability-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.rm-capability-item:hover {
+    background-color: #f6f7f7;
+    border-color: #c3c4c7;
+}
+
+.rm-capability-item input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.rm-capability-item code {
+    font-size: 13px;
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+    background: transparent;
+    padding: 0;
+}
+
+/* ============================================================================
+   MODALS
+   ========================================================================= */
+
+.rm-modal {
+    display: none;
+    position: fixed;
+    z-index: 999999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+}
+
+.rm-modal-content {
+    background-color: #fff;
+    margin: 8% auto;
+    padding: 30px;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    width: 500px;
+    max-width: 90%;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.rm-modal-content h2 {
+    margin-top: 0;
+    color: #1d2327;
+    font-size: 20px;
+}
+
+.rm-modal-close {
+    color: #646970;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+    line-height: 1;
+}
+
+.rm-modal-close:hover,
+.rm-modal-close:focus {
+    color: #1d2327;
+}
+
+/* ============================================================================
+   PERMISSIONS PAGE
+   ========================================================================= */
+
+.rm-permissions-container {
+    margin-top: 20px;
+}
+
+.rm-permission-group {
+    margin-bottom: 40px;
+}
+
+.rm-permission-group .rm-group-title {
+    font-size: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #2271b1;
+    margin-bottom: 15px;
+}
+
+.rm-role-badge {
+    display: inline-block;
+    background: #f0f0f1;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin: 3px;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.rm-role-badge:hover {
+    background: #dcdcde;
+}
+
+.rm-role-badge a {
+    text-decoration: none;
+    color: #2271b1;
+    font-weight: 500;
+}
+
+.rm-role-badge a:hover {
+    color: #135e96;
+}
+
+/* ============================================================================
+   UTILITAIRES
+   ========================================================================= */
+
+.text-muted {
+    color: #646970;
+    font-style: italic;
+}
+
+.text-success {
+    color: #00a32a;
+}
+
+.text-danger {
+    color: #d63638;
+}
+
+.text-warning {
+    color: #996900;
+}
+
+/* ============================================================================
+   RESPONSIVE
+   ========================================================================= */
+
+@media screen and (max-width: 782px) {
+    .role-manager-stats {
+        flex-direction: column;
+    }
+
+    .rm-capabilities-list {
+        grid-template-columns: 1fr;
+    }
+
+    .rm-modal-content {
+        margin: 20% auto;
+        width: 95%;
+    }
+
+    .role-manager .column-actions .button {
+        display: block;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .role-manager {
+        margin-left: -10px;
+        margin-right: -10px;
+        padding: 10px;
+    }
+}
+
+/* ============================================================================
+   ANIMATIONS
+   ========================================================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.notice {
+    animation: fadeIn 0.3s ease;
+}
+
+/* ============================================================================
+   DARK MODE SUPPORT (optionnel)
+   ========================================================================= */
+
+@media (prefers-color-scheme: dark) {
+
+    .stats-card,
+    .rm-capabilities-container,
+    .rm-modal-content {
+        background: #2c3338;
+        border-color: #3c434a;
+    }
+
+    .rm-capability-item:hover {
+        background-color: #3c434a;
+    }
+
+    .rm-role-badge {
+        background: #3c434a;
+    }
+
+    .rm-role-badge:hover {
+        background: #4c5359;
+    }
+}
